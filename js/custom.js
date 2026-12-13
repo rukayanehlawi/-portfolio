@@ -1,4 +1,4 @@
-const sentences = ["I am an Animator", "I am a motion Videos designer"];
+const sentences = ["I am VIDEO EDITOR", "I am a MOTION GRAPHIC DESIGNER"]
 let index = 0; 
 let charIndex = 0; 
 const typingSpeed = 100; 
